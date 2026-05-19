@@ -1,0 +1,30 @@
+﻿@page
+@model ArreglosModel
+
+<h1>Arreglo Aleatorio</h1>
+
+<p>
+    @foreach (var numero in Model.Numeros)
+    {
+        <span>@numero </span>
+    }
+</p>
+
+<p>Suma: @Model.Suma</p>
+<p>Promedio: @Model.Promedio.ToString("0.00")</p>
+
+<h2>Arreglo Ordenado</h2>
+
+<p>
+    @foreach (var numero in Model.Ordenados)
+    {
+        <span>@numero </span>
+    }
+</p>
+
+<p>Moda: @string.Join(", ", Model.Moda)</p>
+<p>Mediana: @Model.Mediana</p>
+
+<a href="/Arreglos">Generar nuevo arreglo</a>
+<br />
+<a href="/">Regresar</a>
